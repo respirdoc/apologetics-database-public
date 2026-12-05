@@ -2,6 +2,8 @@
 
 The Apologetics Database is a structured, citation-backed Christian apologetics reference. Its entries collect manuscript, archaeological, historical, medical, scientific, and philosophical evidence, together with answers to common objections and comparisons with other worldviews. Each entry uses primary sources, a strength rating, the critical view, and an explicit statement of why the item matters for the Christian claim.
 
+Built by Matthew Tucker, DO, with Grok.
+
 **Live site:** https://respirdoc.github.io/apologetics-database/
 
 This repository is a public snapshot of the private source. The live site is deployed from that private repository, by GitHub Pages on its `main` branch.
