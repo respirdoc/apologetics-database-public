@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# build / cache
+dist/
+.output/
+.nitro/
+.tanstack/
+.vercel/
+.vite/
+*.tsbuildinfo
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# sandbox internals (not part of the app)
+.grok/
+.project_id
+.node_modules.lock
+AGENTS.md
+AGENTS.project.md
+artifacts/
+
+# editor
+.idea/
+.vscode/
+*.swp

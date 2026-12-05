@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Apologetics Database",
+      "hasCanvas": false,
+      "bodyTextLen": 6227,
+      "bodyTextHash": "85e632e61547a81beec8c589b820d76a433aa32860cdf257d842f4899ea9dfbe",
+      "bodyTextPrefix": "Skip to content Apologetics DATABASE Collections Discoveries Dia",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Apologetics Database",
+      "hasCanvas": false,
+      "bodyTextLen": 6153,
+      "bodyTextHash": "eac1a5fcc5f423f7b58e995b412afd3281999dd0c6698e3cef18da1a3cd9ae09",
+      "bodyTextPrefix": "Skip to content Apologetics DATABASE LIVING EVIDENCE LIBRARY Evi",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
