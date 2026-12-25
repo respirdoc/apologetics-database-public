@@ -42,8 +42,9 @@ export function EntryCard({
             {doc.meta.navLabel}
           </span>
           {entry.status?.kind === "emerging" ? (
-            <span className="text-[0.72rem] font-semibold uppercase tracking-[0.08em] text-subtle">
-              Emerging · {entry.status.added}
+            <span className="inline-flex items-center gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.08em] text-subtle">
+              <span>Emerging</span>
+              <span>{entry.status.added}</span>
             </span>
           ) : null}
           {entry.group ? (

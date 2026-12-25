@@ -20,14 +20,10 @@ function Home() {
 
   return (
     <main>
-      <section className="relative overflow-hidden border-b border-border">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(90%_60%_at_80%_0%,rgba(76,107,134,0.09),transparent_55%)]" />
+      <section className="border-b border-border">
         <div className="mx-auto grid w-full max-w-[80rem] gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:py-20">
           <div className="stagger-in max-w-[38rem]">
-            <p className="text-[0.75rem] font-semibold uppercase tracking-[0.16em] text-accent">
-              Living evidence library
-            </p>
-            <h1 className="mt-4 font-display text-[2.35rem] font-semibold leading-[1.08] tracking-[-0.04em] text-ink sm:text-[3.35rem]">
+            <h1 className="font-display text-[2.35rem] font-semibold leading-[1.08] tracking-[-0.04em] text-ink sm:text-[3.35rem]">
               Evidence you can actually check.
             </h1>
             <p className="mt-5 text-[1.08rem] leading-relaxed text-muted">
@@ -89,10 +85,7 @@ function Home() {
       <section className="mx-auto w-full max-w-[80rem] px-4 py-16 sm:px-6">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <p className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-accent">
-              Start here
-            </p>
-            <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
+            <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
               Anchors of the case
             </h2>
           </div>
@@ -119,10 +112,7 @@ function Home() {
       <section className="border-y border-border bg-surface/60">
         <div className="mx-auto w-full max-w-[80rem] px-4 py-16 sm:px-6">
           <div className="max-w-2xl">
-            <p className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-accent">
-              The library
-            </p>
-            <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
+            <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
               Five sections, one standard
             </h2>
             <p className="mt-3 text-muted">
@@ -164,10 +154,7 @@ function Home() {
 
       <section className="mx-auto grid w-full max-w-[80rem] gap-12 px-4 py-16 sm:px-6 lg:grid-cols-[1fr_1.1fr] lg:items-start">
         <div>
-          <p className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-accent">
-            Method
-          </p>
-          <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
+          <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
             Written to be used, not merely collected
           </h2>
           <p className="mt-4 leading-relaxed text-muted">
@@ -208,10 +195,7 @@ function Home() {
           <div className="mx-auto w-full max-w-[80rem] px-4 py-16 sm:px-6">
             <div className="flex items-end justify-between gap-4">
               <div>
-                <p className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-accent">
-                  Recently added
-                </p>
-                <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
+                <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
                   Latest discoveries
                 </h2>
               </div>

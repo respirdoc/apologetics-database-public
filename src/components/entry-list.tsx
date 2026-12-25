@@ -58,8 +58,9 @@ function EntryRow({
               </span>
             ) : null}
             {emerging ? (
-              <span className="text-[0.72rem] font-semibold uppercase tracking-[0.06em] text-subtle">
-                Emerging · {entry.status?.added}
+              <span className="inline-flex items-center gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.06em] text-subtle">
+                <span>Emerging</span>
+                {entry.status?.added ? <span>{entry.status.added}</span> : null}
               </span>
             ) : null}
             <StrengthBadge strength={entry.strength} />

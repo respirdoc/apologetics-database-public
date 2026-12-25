@@ -35,7 +35,10 @@ function CategoryPage() {
               hash={section.anchor}
               className="shrink-0 px-2 text-[0.68rem] font-semibold uppercase tracking-[0.1em] text-subtle no-underline hover:text-accent"
             >
-              {section.roman} · {section.title}
+              <span className="inline-flex items-baseline gap-2">
+                <span>{section.roman}</span>
+                <span>{section.title}</span>
+              </span>
             </Link>
             {siblings.map((c) => (
               <Link
@@ -55,8 +58,9 @@ function CategoryPage() {
       ) : null}
       <div className="mx-auto w-full max-w-[80rem] px-4 pb-16 pt-8 sm:px-6 sm:pt-10 lg:grid lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start lg:gap-x-12 lg:pt-12">
         <header className="min-w-0 lg:col-start-1 lg:row-start-1">
-          <p className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-accent">
-            {meta.number} · {meta.accentWord}
+          <p className="inline-flex items-baseline gap-2 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-accent">
+            <span>{meta.number}</span>
+            <span>{meta.accentWord}</span>
           </p>
           <h1 className="mt-2 max-w-3xl font-display text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">
             {doc.title}

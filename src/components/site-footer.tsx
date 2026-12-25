@@ -47,7 +47,10 @@ export function SiteFooter() {
                 hash={section.anchor}
                 className="text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-subtle no-underline hover:text-accent"
               >
-                {section.roman} · {section.title}
+                <span className="inline-flex items-baseline gap-2">
+                  <span>{section.roman}</span>
+                  <span>{section.title}</span>
+                </span>
               </Link>
               <div className="mt-3 flex flex-col gap-1.5">
                 {categoriesInSection(section.id).map((c) => (

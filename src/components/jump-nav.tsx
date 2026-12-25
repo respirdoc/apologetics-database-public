@@ -388,7 +388,7 @@ export function JumpNav({
                   "flex w-full items-start gap-2 rounded-lg px-2 py-2 text-left text-[0.88rem] leading-snug text-muted no-underline transition-colors duration-150 hover:bg-bg-warm hover:text-ink",
                   item.level === 3 && "py-1.5 pl-4 text-[0.82rem]",
                   current &&
-                    "bg-accent-soft font-medium text-ink shadow-[inset_3px_0_0_var(--color-accent)]",
+                    "bg-accent-soft text-ink shadow-[inset_3px_0_0_var(--color-accent)]",
                 );
                 const label = (
                   <>

@@ -397,6 +397,12 @@ Counts are not apples-to-apples (a two-inch papyrus scrap is not a complete Ilia
 
 On 24 November 2026 the Oxford Faculty of Classics announced the AHRC-funded project “Christian Books from Oxyrhynchus” ([announcement](https://www.classics.ox.ac.uk/article/christian-books-from-oxyrhynchus); [project page](https://www.classics.ox.ac.uk/christian-books-from-oxyrhynchus-project)). The Oxyrhynchus Papyri projects list dates it from 1 November 2026 to 1 November 2030 ([projects](https://oxyrhynchus.site.ox.ac.uk/projects)). The Project Lead is Nikolaos Gonis (University College London). The Project Co-Leads are Amin Benaissa and Alison Salvesen (University of Oxford) and Hugh Houghton (University of Birmingham). About 110 biblical manuscripts from Oxyrhynchus have already been published. Ongoing work on the Egypt Exploration Society’s Oxyrhynchus Papyri collection, housed in Oxford, has identified many more unpublished pieces of Greek books from the Roman period and Late Antiquity: approximately 120 of the Septuagint (the Hebrew Bible translated into Greek), 40 of books included in the New Testament, and 10 of the Apostolic Fathers and other early Christian literature. The counts are approximate. Many of the biblical verses attested were previously unknown from Greek papyri. These are identifications in the existing collection, not finds from a new excavation. The aim is authoritative first editions, which by Egypt Exploration Society policy appear first in *The Oxyrhynchus Papyri* ([management and policies](https://oxyrhynchus.site.ox.ac.uk/management-and-policies)). On 7 March 2019 the Society had already reported some twenty unpublished New Testament pieces, none of them apparently earlier than the late second to early third century AD, some ten patristic texts, and over eighty Septuagint and related texts ([Unpublished EES biblical papyri](https://www.ees.ac.uk/resource/unpublished-ees-biblical-papyri.html)). That date bound belongs to the pieces reported in 2019. For the size of the tradition, the 2026 announcement adds to the early Greek manuscript base and to the number of verses with papyrus witnesses. It does not establish earlier dates, and it does not establish a change in the text.
 
+### Update (Dec 2026): 𝔓98 (Revelation) — unpublished IFAO strip
+
+**FLAG: provisional (noted 20 December 2026).** This note will be updated when a peer-reviewed critical edition appears. No official transcription or published edition is out yet, and no strength rating is assigned until then.
+
+Papyrus 98 (`P.IFAO inv. 237b`, housed at the French Institute of Oriental Archaeology [IFAO] in Cairo; published in 1971 and identified as Revelation 1:13–2:1 by Dieter Hagedorn in 1992) is already known as the earliest surviving manuscript of the Book of Revelation, traditionally dated palaeographically to roughly AD 150–250. In spring 2026, Brigham Young University papyrologist Lincoln Blumell identified a previously unjoined 4 × 19 cm strip in the IFAO collection belonging to 𝔓98, adding further text from Revelation 1–2, and presented the find at the Society of Biblical Literature (SBL) annual meeting in November 2026 (live notes from the session: [Stephen C. Carlson, Nov 21, 2026](https://x.com/sccarlson/status/2124207665710825824); popular press coverage followed in December 2026, including [*National Geographic*](https://www.nationalgeographic.com/newsletters/article/biblical-archaeology-discoveries-2026-stones-bones) and the [New York Post](https://nypost.com/2026/12/19/world-news/ancient-bible-passages-predicting-the-return-of-jesus-discovered-after-nearly-2000-years/)). Because Revelation was copied on the reused verso of a sheet whose recto preserves a legal property-division record from Arsinoe (Egypt’s Fayum) dated to the first half of the second century AD, Blumell argues—combining the documentary text with a ~19-year regional median interval before reuse—that 𝔓98’s date narrows toward the mid-to-late second century (roughly AD 150–200), about 55 to 105 years after Revelation’s traditional ~AD 95 date. This is a conference presentation and press coverage rather than a peer-reviewed edition. Exact verse boundaries and readings await formal publication, and a regional median reuse interval is an estimate rather than a hard calendar date for this individual roll.
+
 ## 9. 𝔓52 — Rylands Library Papyrus P. Ryl. Gr. 457 (John 18)
 
 ◦ **Summary**: A credit-card-sized fragment of a papyrus *codex* of John. Recto: John 18:31–33. Verso: John 18:37–38. Officially Papyrus Rylands Greek 457; Gregory–Aland 𝔓52. About 8.9 × 6.4 cm. It is the earliest widely discussed fragment of a canonical Gospel.
@@ -459,7 +465,15 @@ Verso (John 18:37–38), roughly: Jesus answers that he has come into the world 
 
 ◦ **Counterarguments & Responses**: Dating is a range; Pastorals are absent. Response: still the earliest substantial Pauline manuscript by a wide margin. Absence of the Pastorals is a fact about this codex’s contents, not evidence that the rest of Paul is late.
 
-◦ **Further Leads / Cross-references**: 1 Corinthians 15 creed (Category 2); 𝔓66/𝔓75 for the Gospels.
+◦ **Further Leads / Cross-references**: 1 Corinthians 15 creed (Category 2); 𝔓66/𝔓75 for the Gospels. P.Oxy. 7.1008 (P15) and 7.1009 (P16), two further early Pauline folia, are noted below. They are not part of this entry’s rating.
+
+### Update (Dec 2026): P15 and P16 as one Pauline codex (Nongbri)
+
+P.Oxy. 7.1008 and 7.1009 preserve portions of 1 Corinthians 7–8 and Philippians 3–4. In the INTF *Kurzgefasste Liste* they are P15 and P16, and the *Liste* treats them as distinct manuscripts. Since their publication the two fragmentary papyrus folia have had an ambiguous relationship: they are often considered parts of the same codex, while the catalogue keeps them separate.
+
+Brent Nongbri, “A Papyrus Codex of the Pauline Corpus from Oxyrhynchus: The History, Script, and Codicology of P.Oxy. 7.1008 (P15) and 7.1009 (P16),” *Zeitschrift für die neutestamentliche Wissenschaft* 117, no. 1 (2026): 119–134, [https://doi.org/10.1515/znw-2026-0006](https://doi.org/10.1515/znw-2026-0006), print date 29 April 2026, argues from a reconsideration of the published scholarship and from improved digital images that the two folia were once part of the same codex and should be considered a single manuscript rather than two. This note is written from the Crossref metadata and abstract. The full article was not consulted. No date for the hand, no reconstruction of the original codex beyond what the abstract states, and no change to the wording of 1 Corinthians or Philippians is claimed here.
+
+If the one-codex argument is accepted, the two catalogue numbers would name one Pauline book rather than two separate copies. That would be a reclassification of known leaves, not a newly found papyrus, and it would not by itself move the date of 𝔓46 or the rating of this entry. INTF’s current treatment of P15 and P16 as distinct manuscripts is left as the catalogue fact until the *Liste* itself changes. The note does not assign a strength rating of its own. Early Pauline attestation remains carried by 𝔓46.
 
 ## 11. 𝔓66 — Bodmer II / Gospel of John
 
@@ -555,7 +569,7 @@ The fragment is small. One small fragment is not a Gospel. The reason to keep it
 
 “𝔓72 mixes canonical and non-canonical books, so the canon was open and these letters were optional.” A miscellaneous codex shows a scribe’s collection. It does not show that churches could drop 1 Peter and keep a homily in its place as the same kind of book. The entry claims copying, not a finished canon list. The canon is a further question, answered in [New Testament canon formation](/c/manuscripts/new-testament-canon-formation), and a papyrus is not the council that closed it.
 
-◦ **Further Leads / Cross-references**: 𝔓52 and 𝔓66 for John; 𝔓46 for Paul; Jude 5 in §5; the difference between a variant and a lost text in §§2–3. Unpublished Christian books identified in the existing Oxyrhynchus collection are noted under §8 (FLAG, November 2026) and are not part of this rating.
+◦ **Further Leads / Cross-references**: 𝔓52 and 𝔓66 for John; 𝔓46 for Paul; Jude 5 in §5; the difference between a variant and a lost text in §§2–3. Unpublished Christian books identified in the existing Oxyrhynchus collection are noted under §8 (FLAG, November 2026) and are not part of this rating. The unpublished 𝔓98 (Revelation) IFAO strip is noted provisionally under §8 (FLAG, December 2026) and is not part of this rating. Nongbri’s 2026 argument that P.Oxy. 7.1008 (P15) and 7.1009 (P16) are folia of one Pauline codex is noted under §10 and is not part of this rating.
 
 ## 14. Codex Sinaiticus (א / 01)
 
@@ -817,26 +831,27 @@ Reception is also not inspiration, and it is not evidence. A book can be early, 
 10. Nongbri, Brent. “The Use and Abuse of P52.” *HTR* 98 (2005): 23–48. [https://doi.org/10.1017/S0017816005000842](https://doi.org/10.1017/S0017816005000842)
 11. Nongbri, Brent. “Reconsidering the Place of Papyrus Bodmer XIV–XV (𝔓75).” *JBL* 135 (2016): 405–37. [https://doi.org/10.15699/jbl.1352.2016.2803](https://doi.org/10.15699/jbl.1352.2016.2803)
 12. Nongbri, Brent. *God’s Library*. Yale, 2018.
-13. Orsini, Pasquale, and Willy Clarysse. “Early New Testament Manuscripts and Their Dates.” *ETL* 88 (2012): 443–74.
-14. Roberts, C. H. *An Unpublished Fragment of the Fourth Gospel*. Manchester, 1935.
-15. Codex Sinaiticus Project. [https://www.codexsinaiticus.org/](https://www.codexsinaiticus.org/)
-16. British Library, Codex Alexandrinus. [https://www.bl.uk/collection-items/codex-alexandrinus](https://www.bl.uk/collection-items/codex-alexandrinus)
-17. CSNTM. [https://www.csntm.org/](https://www.csntm.org/)
-18. Ulrich, Eugene, and Peter W. Flint. *DJD* XXXII (*Isaiah Scrolls*). Clarendon, 2010.
-19. Parker, D. C. *An Introduction to the New Testament Manuscripts and Their Texts*. Cambridge: Cambridge University Press, 2008.
-20. Nestle-Aland *Novum Testamentum Graece*, 28th ed. [online text](https://www.academic-bible.com/en/online-bibles/novum-testamentum-graece-na-28/read-the-bible-text/).
-21. Aland, Barbara, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger, eds. *The Greek New Testament*. 5th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2014.
-22. Robinson, Maurice A., and William G. Pierpont, eds. *The New Testament in the Original Greek: Byzantine Textform*. Southborough, MA: Chilton Book Publishing, 2005.
-23. Royse, James R. *Scribal Habits in Early Greek New Testament Papyri*. New Testament Tools, Studies and Documents 36. Leiden: Brill, 2008.
-24. Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress, 2012.
-25. Wasserman, Tommy. *The Epistle of Jude: Its Text and Transmission*. Coniectanea Biblica, New Testament Series 43. Stockholm: Almqvist & Wiksell International, 2006.
-26. Wasserman, Tommy, and Peter J. Gurry. *A New Approach to Textual Criticism: An Introduction to the Coherence-Based Genealogical Method*. Atlanta: SBL Press, 2017.
-27. Westcott, Brooke Foss, and Fenton John Anthony Hort. *The New Testament in the Original Greek*. Vol. 2, *Introduction, Appendix*. London: Macmillan, 1881.
-28. Testuz, Michel. *Papyrus Bodmer VII–IX*. Cologny-Geneva: Bibliotheca Bodmeriana, 1959.
-29. Athanasius. Festal Letter 39 (367).
-30. Hahneman, Geoffrey Mark. *The Muratorian Fragment and the Development of the Canon*. Oxford: Clarendon Press, 1992.
-31. Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Clarendon Press, 1987.
-32. Muratori, Ludovico Antonio. The Muratorian fragment, in *Antiquitates Italicae Medii Aevi*, vol. 3. Milan, 1740.
+13. Nongbri, Brent. “A Papyrus Codex of the Pauline Corpus from Oxyrhynchus: The History, Script, and Codicology of P.Oxy. 7.1008 (P15) and 7.1009 (P16).” *ZNW* 117, no. 1 (2026): 119–134. [https://doi.org/10.1515/znw-2026-0006](https://doi.org/10.1515/znw-2026-0006)
+14. Orsini, Pasquale, and Willy Clarysse. “Early New Testament Manuscripts and Their Dates.” *ETL* 88 (2012): 443–74.
+15. Roberts, C. H. *An Unpublished Fragment of the Fourth Gospel*. Manchester, 1935.
+16. Codex Sinaiticus Project. [https://www.codexsinaiticus.org/](https://www.codexsinaiticus.org/)
+17. British Library, Codex Alexandrinus. [https://www.bl.uk/collection-items/codex-alexandrinus](https://www.bl.uk/collection-items/codex-alexandrinus)
+18. CSNTM. [https://www.csntm.org/](https://www.csntm.org/)
+19. Ulrich, Eugene, and Peter W. Flint. *DJD* XXXII (*Isaiah Scrolls*). Clarendon, 2010.
+20. Parker, D. C. *An Introduction to the New Testament Manuscripts and Their Texts*. Cambridge: Cambridge University Press, 2008.
+21. Nestle-Aland *Novum Testamentum Graece*, 28th ed. [online text](https://www.academic-bible.com/en/online-bibles/novum-testamentum-graece-na-28/read-the-bible-text/).
+22. Aland, Barbara, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger, eds. *The Greek New Testament*. 5th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2014.
+23. Robinson, Maurice A., and William G. Pierpont, eds. *The New Testament in the Original Greek: Byzantine Textform*. Southborough, MA: Chilton Book Publishing, 2005.
+24. Royse, James R. *Scribal Habits in Early Greek New Testament Papyri*. New Testament Tools, Studies and Documents 36. Leiden: Brill, 2008.
+25. Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress, 2012.
+26. Wasserman, Tommy. *The Epistle of Jude: Its Text and Transmission*. Coniectanea Biblica, New Testament Series 43. Stockholm: Almqvist & Wiksell International, 2006.
+27. Wasserman, Tommy, and Peter J. Gurry. *A New Approach to Textual Criticism: An Introduction to the Coherence-Based Genealogical Method*. Atlanta: SBL Press, 2017.
+28. Westcott, Brooke Foss, and Fenton John Anthony Hort. *The New Testament in the Original Greek*. Vol. 2, *Introduction, Appendix*. London: Macmillan, 1881.
+29. Testuz, Michel. *Papyrus Bodmer VII–IX*. Cologny-Geneva: Bibliotheca Bodmeriana, 1959.
+30. Athanasius. Festal Letter 39 (367).
+31. Hahneman, Geoffrey Mark. *The Muratorian Fragment and the Development of the Canon*. Oxford: Clarendon Press, 1992.
+32. Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Clarendon Press, 1987.
+33. Muratori, Ludovico Antonio. The Muratorian fragment, in *Antiquitates Italicae Medii Aevi*, vol. 3. Milan, 1740.
 {: .works-cited}
 
 Images on this page are public-domain photographs or published facsimiles via Wikimedia Commons and the holding libraries named in the captions. They are examples of the artifacts, not a substitute for the critical editions.

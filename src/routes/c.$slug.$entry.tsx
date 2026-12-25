@@ -70,10 +70,15 @@ function EntryPage() {
 
         <div className="mt-8 grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
           <article className="max-w-[46rem]">
-            <p className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-accent">
-              {doc.meta.navLabel}
-              {entry.group ? ` · ${entry.group}` : ""}
-              {entry.status?.kind === "emerging" ? ` · Emerging, added ${entry.status.added}` : ""}
+            <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-accent">
+              <span>{doc.meta.navLabel}</span>
+              {entry.group ? <span>{entry.group}</span> : null}
+              {entry.status?.kind === "emerging" ? (
+                <>
+                  <span>Emerging</span>
+                  <span>added {entry.status.added}</span>
+                </>
+              ) : null}
             </p>
             <h1 className="mt-3 font-display text-[2.15rem] font-semibold leading-[1.12] tracking-[-0.04em] text-ink sm:text-[2.75rem]">
               {entry.displayTitle}

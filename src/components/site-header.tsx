@@ -237,7 +237,10 @@ export function SiteHeader() {
                     className="block px-2 text-[0.68rem] font-semibold uppercase tracking-[0.1em] text-accent no-underline"
                     onClick={() => setMegaOpen(false)}
                   >
-                    {section.roman} · {section.title}
+                    <span className="inline-flex items-baseline gap-2">
+                      <span>{section.roman}</span>
+                      <span>{section.title}</span>
+                    </span>
                   </Link>
                   <div className="mt-2 flex flex-col">
                     {categoriesInSection(section.id).map((c) => (
@@ -290,7 +293,10 @@ export function SiteHeader() {
                 className="px-2 text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-subtle no-underline"
                 onClick={() => setDrawerOpen(false)}
               >
-                {section.roman} · {section.title}
+                <span className="inline-flex items-baseline gap-2">
+                  <span>{section.roman}</span>
+                  <span>{section.title}</span>
+                </span>
               </Link>
               <div className="mt-1 flex flex-col">
                 {categoriesInSection(section.id).map((c) => (
