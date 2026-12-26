@@ -10,7 +10,7 @@ function Discoveries() {
 
   return (
     <main className="mx-auto w-full max-w-[80rem] px-4 py-12 sm:px-6 sm:py-16">
-      <h1 className="max-w-3xl font-display text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">
+      <h1 className="max-w-3xl font-display text-4xl font-semibold tracking-[-0.04em] text-ink text-balance sm:text-5xl">
         Discoveries
       </h1>
       <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">

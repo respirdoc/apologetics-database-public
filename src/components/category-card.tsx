@@ -22,12 +22,12 @@ export function CategoryCard({ doc }: { doc: CategoryDoc }) {
           <span className="font-display text-2xl font-medium tracking-[-0.04em] text-accent/80">
             {doc.meta.number}
           </span>
-          <ArrowUpRight className="size-4 text-subtle transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          <ArrowUpRight className="icon-optical size-4 text-subtle transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </div>
-        <h3 className="mt-4 font-display text-[1.28rem] font-semibold leading-snug tracking-[-0.03em] text-ink text-balance">
+        <h3 className="mt-3 font-display text-[1.28rem] font-semibold leading-snug tracking-[-0.03em] text-ink text-balance">
           {doc.meta.title}
         </h3>
-        <p className="mt-2 line-clamp-2 text-[0.92rem] leading-relaxed text-muted">
+        <p className="mt-1.5 line-clamp-2 text-[0.92rem] leading-relaxed text-muted">
           {doc.meta.blurb}
         </p>
         <p className="mt-auto pt-4 text-[0.75rem] font-semibold uppercase tracking-[0.08em] text-subtle">

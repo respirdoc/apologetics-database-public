@@ -8,7 +8,7 @@ export const Route = createFileRoute("/browse")({ component: Browse });
 function Browse() {
   return (
     <main className="mx-auto w-full max-w-[80rem] px-4 py-12 sm:px-6 sm:py-16">
-      <h1 className="max-w-3xl font-display text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">
+      <h1 className="max-w-3xl font-display text-4xl font-semibold tracking-[-0.04em] text-ink text-balance sm:text-5xl">
         Five questions, one standard
       </h1>
       <p className="mt-4 max-w-2xl text-lg text-muted">
@@ -26,7 +26,7 @@ function Browse() {
             <p className="text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-accent">
               {section.roman}
             </p>
-            <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
+            <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.03em] text-ink text-balance">
               {section.title}
             </h2>
             <p className="mt-3 text-[0.72rem] font-semibold uppercase tracking-[0.1em] text-subtle">

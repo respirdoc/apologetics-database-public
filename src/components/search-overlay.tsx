@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { Link } from "@tanstack/react-router";
 import { Search } from "lucide-react";
 import { searchEntries, type SearchHit } from "@/lib/content";
+import { isSearchableQuery } from "@/lib/search-normalize";
 import { StrengthBadge } from "@/components/strength-badge";
 
 export function SearchOverlay({
@@ -43,7 +44,7 @@ export function SearchOverlay({
       <button className="search-backdrop" type="button" aria-label="Close search" onClick={onClose} />
       <div className="search-panel">
         <label className="flex items-center gap-3 rounded-[18px] bg-bg px-4 py-3">
-          <Search className="size-4 shrink-0 text-subtle" />
+          <Search className="icon-optical size-4 shrink-0 text-subtle" />
           <input
             ref={inputRef}
             value={query}
@@ -56,7 +57,7 @@ export function SearchOverlay({
           </kbd>
         </label>
         <div className="mt-2 max-h-[min(28rem,55vh)] overflow-auto px-1 py-1">
-          {query.trim().length < 2 ? (
+          {!isSearchableQuery(query) ? (
             <p className="px-3 py-6 text-sm text-muted">
               Type at least two characters. Try “P52”, “Tacitus”, or “fine-tuning”.
             </p>
@@ -85,7 +86,7 @@ export function SearchOverlay({
                       <span className="block text-[0.68rem] font-semibold uppercase tracking-[0.08em] text-accent">
                         {hit.categoryTitle}
                       </span>
-                      <span className="mt-0.5 block font-medium leading-snug text-ink">
+                      <span className="mt-0.5 block font-medium leading-snug text-ink text-balance">
                         {hit.title}
                       </span>
                       {hit.summary ? (

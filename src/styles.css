@@ -29,10 +29,11 @@
   --radius-xl: 28px;
 
   --shadow-border:
-    0px 0px 0px 1px rgba(42, 50, 56, 0.07), 0px 1px 2px -1px rgba(42, 50, 56, 0.06),
-    0px 8px 24px -16px rgba(42, 50, 56, 0.12);
+    0px 0px 0px 1px rgba(42, 50, 56, 0.055), 0px 1px 1px rgba(42, 50, 56, 0.03),
+    0px 10px 28px -18px rgba(42, 50, 56, 0.14);
   --shadow-border-hover:
-    0px 0px 0px 1px rgba(42, 50, 56, 0.12), 0px 8px 28px -12px rgba(42, 50, 56, 0.16);
+    0px 0px 0px 1px rgba(42, 50, 56, 0.09), 0px 2px 4px -2px rgba(42, 50, 56, 0.05),
+    0px 14px 32px -16px rgba(42, 50, 56, 0.16);
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --motion-quick: 150ms;
@@ -57,7 +58,8 @@
 
   h1,
   h2,
-  h3 {
+  h3,
+  h4 {
     text-wrap: balance;
     letter-spacing: -0.03em;
   }
@@ -473,6 +475,52 @@
     scrollbar-color: var(--color-border-strong) transparent;
   }
 
+  .pressable {
+    transition-property: transform, background-color, color, box-shadow;
+    transition-duration: 100ms, 150ms, 150ms, 150ms;
+    transition-timing-function: var(--ease-out);
+  }
+  .pressable:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  .icon-optical {
+    display: block;
+    transform: translateY(0.5px);
+  }
+
+  .scroll-fade-x {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .scroll-fade-x::-webkit-scrollbar {
+    display: none;
+  }
+  @media (max-width: 767px) {
+    .scroll-fade-x.is-overflow {
+      mask-image: linear-gradient(
+        to right,
+        #000 0,
+        #000 calc(100% - 1.85rem),
+        transparent 100%
+      );
+    }
+    .scroll-fade-x.is-overflow.is-scrolled {
+      mask-image: linear-gradient(
+        to right,
+        transparent 0,
+        #000 1.35rem,
+        #000 calc(100% - 1.85rem),
+        transparent 100%
+      );
+    }
+    .scroll-fade-x.is-overflow.is-end,
+    .scroll-fade-x.is-overflow.is-scrolled.is-end {
+      mask-image: linear-gradient(to right, transparent 0, #000 1.35rem, #000 100%);
+    }
+  }
+
   .card-lift {
     box-shadow: var(--shadow-border);
     transition:
@@ -482,6 +530,9 @@
   .card-lift:hover {
     box-shadow: var(--shadow-border-hover);
     transform: translateY(-2px);
+  }
+  .card-lift:active {
+    transform: scale(0.985);
   }
 
   .progress-bar {
@@ -529,10 +580,16 @@
   .search-backdrop,
   .card-lift,
   .site-header,
-  .hamburger span {
+  .hamburger span,
+  .pressable,
+  .jump-chevron {
     transition: none !important;
     animation: none !important;
     filter: none !important;
+  }
+  .pressable:active:not(:disabled),
+  .card-lift:active {
+    transform: none !important;
   }
 }
 

@@ -197,14 +197,14 @@ export function SiteHeader() {
           <div className="flex items-center gap-1">
             <button
               type="button"
-              className="inline-flex h-11 min-h-11 items-center gap-2 rounded-full px-3 text-muted transition-colors duration-150 hover:bg-accent-soft hover:text-ink"
+              className="pressable inline-flex h-11 min-h-11 items-center gap-2 rounded-full px-3 text-muted transition-colors duration-150 hover:bg-accent-soft hover:text-ink"
               onClick={() => {
                 setMegaOpen(false);
                 setSearchOpen(true);
               }}
               aria-label="Search"
             >
-              <Search className="size-4" />
+              <Search className="icon-optical size-4" />
               <span className="hidden text-sm font-medium sm:inline">Search</span>
               <kbd className="hidden rounded-md bg-bg-warm px-1.5 py-0.5 text-[0.65rem] font-medium text-subtle lg:inline">
                 ⌘K
@@ -212,7 +212,7 @@ export function SiteHeader() {
             </button>
             <button
               type="button"
-              className={cn("hamburger lg:hidden", drawerOpen && "is-open")}
+              className={cn("hamburger pressable lg:hidden", drawerOpen && "is-open")}
               aria-label={drawerOpen ? "Close menu" : "Open menu"}
               aria-expanded={drawerOpen}
               onClick={() => setDrawerOpen((v) => !v)}

@@ -23,7 +23,7 @@ function Home() {
       <section className="border-b border-border">
         <div className="mx-auto grid w-full max-w-[80rem] gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:py-20">
           <div className="stagger-in max-w-[38rem]">
-            <h1 className="font-display text-[2.35rem] font-semibold leading-[1.08] tracking-[-0.04em] text-ink sm:text-[3.35rem]">
+            <h1 className="font-display text-[2.35rem] font-semibold leading-[1.08] tracking-[-0.04em] text-ink text-balance sm:text-[3.35rem]">
               Evidence you can actually check.
             </h1>
             <p className="mt-5 text-[1.08rem] leading-relaxed text-muted">
@@ -35,7 +35,7 @@ function Home() {
               <Link to="/browse" className="no-underline">
                 <Button className="pl-5 pr-4">
                   Browse collections
-                  <ArrowRight className="size-4" />
+                  <ArrowRight className="icon-optical size-4" />
                 </Button>
               </Link>
               <Link to="/discoveries" className="no-underline">
@@ -85,7 +85,7 @@ function Home() {
       <section className="mx-auto w-full max-w-[80rem] px-4 py-16 sm:px-6">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
+            <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink text-balance">
               Anchors of the case
             </h2>
           </div>
@@ -94,7 +94,7 @@ function Home() {
             className="hidden items-center gap-1 text-sm font-medium text-accent no-underline hover:text-accent-hover sm:inline-flex"
           >
             All collections
-            <ArrowRight className="size-4" />
+            <ArrowRight className="icon-optical size-4" />
           </Link>
         </div>
         {lead ? (
@@ -112,10 +112,10 @@ function Home() {
       <section className="border-y border-border bg-surface/60">
         <div className="mx-auto w-full max-w-[80rem] px-4 py-16 sm:px-6">
           <div className="max-w-2xl">
-            <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
+            <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink text-balance">
               Five sections, one standard
             </h2>
-            <p className="mt-3 text-muted">
+            <p className="mt-2.5 text-muted">
               Read them in order if you are new to the case. Each section says what to open
               first and what that section is not claiming. Every entry still uses the same
               template: summary, context, relevance, sources, rating, and counterarguments.
@@ -154,10 +154,10 @@ function Home() {
 
       <section className="mx-auto grid w-full max-w-[80rem] gap-12 px-4 py-16 sm:px-6 lg:grid-cols-[1fr_1.1fr] lg:items-start">
         <div>
-          <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
+          <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink text-balance">
             Written to be used, not merely collected
           </h2>
-          <p className="mt-4 leading-relaxed text-muted">
+          <p className="mt-3 leading-relaxed text-muted">
             A typical entry opens with a short summary, then the date and setting, then a
             section titled <span className="text-fg">Relevance / Why This Supports the Christian Worldview</span>.
             That last part is the point: it states what claim the evidence actually bears on.
@@ -169,7 +169,7 @@ function Home() {
           </p>
           <Link to="/method" className="mt-6 inline-flex items-center gap-1 text-sm font-medium text-accent no-underline hover:text-accent-hover">
             How entries are written
-            <ArrowRight className="size-4" />
+            <ArrowRight className="icon-optical size-4" />
           </Link>
         </div>
         <ol className="grid gap-3">
@@ -195,7 +195,7 @@ function Home() {
           <div className="mx-auto w-full max-w-[80rem] px-4 py-16 sm:px-6">
             <div className="flex items-end justify-between gap-4">
               <div>
-                <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink">
+                <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink text-balance">
                   Latest discoveries
                 </h2>
               </div>
@@ -204,7 +204,7 @@ function Home() {
                 className="inline-flex items-center gap-1 text-sm font-medium text-accent no-underline hover:text-accent-hover"
               >
                 View all
-                <ArrowRight className="size-4" />
+                <ArrowRight className="icon-optical size-4" />
               </Link>
             </div>
             <EntryList

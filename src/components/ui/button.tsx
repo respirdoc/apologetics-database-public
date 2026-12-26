@@ -2,7 +2,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 font-medium transition-[background-color,color,box-shadow,transform] duration-150 ease-out active:not-disabled:scale-[0.96] disabled:opacity-50 disabled:pointer-events-none",
+  "pressable inline-flex items-center justify-center gap-2 font-medium transition-[background-color,color,box-shadow,transform] duration-150 ease-out disabled:opacity-50 disabled:pointer-events-none [&_svg]:translate-y-px",
   {
     variants: {
       variant: {
@@ -37,7 +37,7 @@ export function Button({
     <button
       className={cn(
         buttonVariants({ variant, size }),
-        isStatic && "active:scale-100",
+        isStatic && "active:scale-100 motion-reduce:active:scale-100",
         className,
       )}
       {...props}

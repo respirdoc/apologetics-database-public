@@ -10,7 +10,7 @@ function Method() {
     <main className="mx-auto w-full max-w-[80rem] px-4 py-12 sm:px-6 sm:py-16">
       <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <article className="max-w-[42rem]">
-          <h1 className="font-display text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">
+          <h1 className="font-display text-4xl font-semibold tracking-[-0.04em] text-ink text-balance sm:text-5xl">
             How the entries are written
           </h1>
           <div className="prose-article mt-8">
@@ -84,7 +84,7 @@ function Method() {
         <div dangerouslySetInnerHTML={{ __html: essays }} />
       </section>
       <section className="mt-16 max-w-[42rem]">
-        <h2 className="font-display text-2xl font-semibold tracking-[-0.03em] text-ink">
+        <h2 className="font-display text-2xl font-semibold tracking-[-0.03em] text-ink text-balance">
           Official template
         </h2>
         <div

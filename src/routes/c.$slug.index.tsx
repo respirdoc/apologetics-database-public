@@ -4,6 +4,7 @@ import { getCategoryDoc } from "@/lib/content";
 import { legacyCategoryRedirect } from "@/lib/redirects";
 import { EntryList } from "@/components/entry-list";
 import { CollectionNav } from "@/components/collection-nav";
+import { ScrollFade } from "@/components/scroll-fade";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/c/$slug/")({
@@ -29,7 +30,7 @@ function CategoryPage() {
     <main>
       {section ? (
         <nav className="border-b border-border" aria-label="Related collections">
-          <div className="mx-auto flex w-full max-w-[80rem] items-center gap-1 overflow-x-auto px-4 py-2 sm:px-6">
+          <ScrollFade className="mx-auto flex w-full max-w-[80rem] items-center gap-1 px-4 py-2 sm:px-6">
             <Link
               to="/browse"
               hash={section.anchor}
@@ -46,14 +47,14 @@ function CategoryPage() {
                 to="/c/$slug"
                 params={{ slug: c.slug }}
                 className={cn(
-                  "shrink-0 rounded-full px-3 py-1.5 text-[0.82rem] font-medium text-muted no-underline transition-colors duration-150 hover:text-ink",
+                  "pressable shrink-0 rounded-full px-3 py-1.5 text-[0.82rem] font-medium text-muted no-underline transition-colors duration-150 hover:text-ink",
                   c.slug === slug && "bg-accent-soft text-accent",
                 )}
               >
                 {c.navLabel}
               </Link>
             ))}
-          </div>
+          </ScrollFade>
         </nav>
       ) : null}
       <div className="mx-auto w-full max-w-[80rem] px-4 pb-16 pt-8 sm:px-6 sm:pt-10 lg:grid lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start lg:gap-x-12 lg:pt-12">
@@ -62,18 +63,18 @@ function CategoryPage() {
             <span>{meta.number}</span>
             <span>{meta.accentWord}</span>
           </p>
-          <h1 className="mt-2 max-w-3xl font-display text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">
+          <h1 className="mt-2 max-w-3xl font-display text-4xl font-semibold tracking-[-0.04em] text-ink text-balance sm:text-5xl">
             {doc.title}
           </h1>
-          {doc.entries.length >= 4 ? <CollectionNav doc={doc} placement="menu" /> : null}
           {doc.lede ? (
-            <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{doc.lede}</p>
+            <p className="mt-3 max-w-2xl text-lg leading-relaxed text-muted">{doc.lede}</p>
           ) : null}
-          <p className="mt-4 text-[0.78rem] font-medium uppercase tracking-[0.08em] text-subtle">
+          <p className="mt-3 text-[0.78rem] font-medium uppercase tracking-[0.08em] text-subtle">
             {doc.entries.length === 0
               ? "Notes, not yet split into entries"
               : `${doc.entries.length} ${doc.entries.length === 1 ? "entry" : "entries"}`}
           </p>
+          {doc.entries.length >= 4 ? <CollectionNav doc={doc} placement="menu" /> : null}
         </header>
         {doc.entries.length >= 4 ? <CollectionNav doc={doc} placement="rail" /> : null}
         <div className="min-w-0 mt-8 lg:col-start-1 lg:row-start-2">
@@ -87,7 +88,7 @@ function CategoryPage() {
           {doc.blocks.map((block, index) =>
             block.kind === "prose" ? (
               <section key={`prose-${index}`} className="mb-10 max-w-[42rem]">
-                <h2 className="mb-4 font-display text-2xl font-semibold tracking-[-0.03em] text-ink">
+                <h2 className="mb-4 font-display text-2xl font-semibold tracking-[-0.03em] text-ink text-balance">
                   {block.title}
                 </h2>
                 <div className="prose-article" dangerouslySetInnerHTML={{ __html: block.html }} />
@@ -95,7 +96,7 @@ function CategoryPage() {
             ) : (
               <section key={block.group || `entries-${index}`} className="mb-10">
                 {block.group ? (
-                  <h2 className="mb-3 font-display text-xl font-semibold tracking-[-0.03em] text-ink">
+                  <h2 className="mb-3 font-display text-xl font-semibold tracking-[-0.03em] text-ink text-balance">
                     {block.group}
                   </h2>
                 ) : null}

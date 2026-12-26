@@ -47,7 +47,7 @@ function EntryRow({
         <span className="min-w-0">
           <span
             id={titleId}
-            className="block font-display text-[1.02rem] font-semibold leading-snug tracking-[-0.02em] text-ink group-hover:text-accent"
+            className="block font-display text-[1.02rem] font-semibold leading-snug tracking-[-0.02em] text-ink text-balance group-hover:text-accent"
           >
             {entry.displayTitle}
           </span>

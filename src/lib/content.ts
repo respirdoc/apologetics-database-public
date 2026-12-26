@@ -1,5 +1,12 @@
 import { marked } from "marked";
 import { CATEGORIES, CATEGORY_BY_SLUG, type CategoryMeta } from "./categories";
+import {
+  compactSearchText,
+  isSearchableQuery,
+  matchesSearch,
+  normalizeSearchText,
+  searchTerms,
+} from "./search-normalize";
 import { assetUrl } from "./utils";
 
 marked.setOptions({ gfm: true, breaks: false });
@@ -544,20 +551,23 @@ export type SearchHit = {
 };
 
 export function searchEntries(query: string, limit = 24): SearchHit[] {
-  const q = query.trim().toLowerCase();
-  if (q.length < 2) return [];
-  const terms = q.split(/\s+/).filter(Boolean);
+  if (!isSearchableQuery(query)) return [];
+  const phrase = normalizeSearchText(query);
+  const phraseCompact = compactSearchText(query);
+  const terms = searchTerms(query);
   const hits: Array<SearchHit & { score: number }> = [];
   for (const doc of getAllDocs()) {
     for (const entry of doc.entries) {
-      const hay = `${entry.displayTitle} ${doc.meta.title} ${entry.searchText}`.toLowerCase();
-      if (!terms.every((t) => hay.includes(t))) continue;
+      const hay = `${entry.displayTitle} ${doc.meta.title} ${entry.searchText}`;
+      if (!matchesSearch(hay, query)) continue;
       let score = 0;
-      const titleHay = entry.displayTitle.toLowerCase();
-      if (titleHay.includes(q)) score += 8;
+      const titleHay = normalizeSearchText(entry.displayTitle);
+      const titleCompact = compactSearchText(entry.displayTitle);
+      const summaryHay = normalizeSearchText(entry.summary);
+      if (titleHay.includes(phrase) || titleCompact.includes(phraseCompact)) score += 8;
       for (const t of terms) {
-        if (titleHay.includes(t)) score += 4;
-        if (entry.summary.toLowerCase().includes(t)) score += 2;
+        if (titleHay.includes(t) || titleCompact.includes(t)) score += 4;
+        if (summaryHay.includes(t) || compactSearchText(entry.summary).includes(t)) score += 2;
       }
       hits.push({
         categorySlug: doc.meta.slug,

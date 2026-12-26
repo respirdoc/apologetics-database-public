@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ChevronDown, ChevronUp, Search, X } from "lucide-react";
+import { isSearchableQuery, matchesSearch, normalizeSearchText } from "@/lib/search-normalize";
 import { cn } from "@/lib/utils";
 
 export type JumpItem = {
@@ -151,11 +152,13 @@ export function JumpNav({
   const windowSize = placement === "rail" ? cap : selected.items.length;
   const activeIndex = selected.items.findIndex((item) => item.key === selected.activeKey);
   const activeItem = activeIndex >= 0 ? selected.items[activeIndex] : undefined;
-  const needle = query.trim().toLowerCase();
+  const needle = normalizeSearchText(query);
   const matched = filtering
-    ? selected.items.filter((item) =>
-        `${item.label} ${item.group ?? ""}`.toLowerCase().includes(needle),
-      )
+    ? selected.items.filter((item) => {
+        const hay = `${item.label} ${item.group ?? ""}`;
+        if (!isSearchableQuery(query)) return normalizeSearchText(hay).includes(needle);
+        return matchesSearch(hay, query);
+      })
     : selected.items;
   const paged = placement === "rail" && !filtering && selected.items.length > windowSize;
   const maxOffset = Math.max(0, selected.items.length - windowSize);
@@ -235,7 +238,7 @@ export function JumpNav({
                 aria-controls={`${tabPrefix}-panel`}
                 tabIndex={selectedTab ? 0 : -1}
                 className={cn(
-                  "rounded-md px-2 py-1.5 text-[0.78rem] font-semibold tracking-[-0.01em] transition-colors duration-150",
+                  "pressable rounded-md px-2 py-1.5 text-[0.78rem] font-semibold tracking-[-0.01em] transition-colors duration-150",
                   selectedTab
                     ? "bg-surface text-ink shadow-[var(--shadow-border)]"
                     : "text-muted hover:text-ink",
@@ -299,7 +302,7 @@ export function JumpNav({
                 chrome === "plain" ? "border border-border bg-surface/70" : "bg-bg",
               )}
             >
-              <Search className="size-3.5 shrink-0 text-subtle" aria-hidden="true" />
+              <Search className="icon-optical size-3.5 shrink-0 text-subtle" aria-hidden="true" />
               <input
                 id={inputId}
                 type="search"
@@ -318,14 +321,14 @@ export function JumpNav({
               {query ? (
                 <button
                   type="button"
-                  className="rounded-md p-0.5 text-subtle hover:text-ink"
+                  className="pressable rounded-md p-0.5 text-subtle hover:text-ink"
                   aria-label="Clear search"
                   onClick={() => {
                     setQuery("");
                     document.getElementById(inputId)?.focus();
                   }}
                 >
-                  <X className="size-3.5" />
+                  <X className="icon-optical size-3.5" />
                 </button>
               ) : null}
             </div>
@@ -343,7 +346,7 @@ export function JumpNav({
         {!activeVisible && activeItem && (filtering || paged) ? (
           <button
             type="button"
-            className="mt-3 w-full rounded-lg bg-accent-soft px-2.5 py-2 text-left"
+            className="pressable mt-3 w-full rounded-lg bg-accent-soft px-2.5 py-2 text-left"
             onClick={() => {
               setQuery("");
               setPinnedOffset(null);
@@ -362,14 +365,14 @@ export function JumpNav({
           {paged ? (
             <button
               type="button"
-              className="mb-1 flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-[0.8rem] font-medium text-accent transition-colors duration-150 hover:bg-accent-soft disabled:cursor-default disabled:opacity-35 disabled:hover:bg-transparent"
+              className="pressable mb-1 flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-[0.8rem] font-medium text-accent transition-colors duration-150 hover:bg-accent-soft disabled:cursor-default disabled:opacity-35 disabled:hover:bg-transparent"
               disabled={earlier === 0}
               onClick={() => move(-1)}
               aria-label={
                 earlier === 0 ? `No earlier ${unitLabel}` : `Show ${earlier} earlier ${unitLabel}`
               }
             >
-              <ChevronUp className="size-3.5" aria-hidden="true" />
+              <ChevronUp className="icon-optical size-3.5" aria-hidden="true" />
               Earlier {unitLabel}
               <span className="ml-auto tabular-nums text-subtle">{earlier > 0 ? earlier : ""}</span>
             </button>
@@ -448,14 +451,14 @@ export function JumpNav({
           {paged ? (
             <button
               type="button"
-              className="mt-1 flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-[0.8rem] font-medium text-accent transition-colors duration-150 hover:bg-accent-soft disabled:cursor-default disabled:opacity-35 disabled:hover:bg-transparent"
+              className="pressable mt-1 flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-[0.8rem] font-medium text-accent transition-colors duration-150 hover:bg-accent-soft disabled:cursor-default disabled:opacity-35 disabled:hover:bg-transparent"
               disabled={later === 0}
               onClick={() => move(1)}
               aria-label={
                 later === 0 ? `No later ${unitLabel}` : `Show ${later} later ${unitLabel}`
               }
             >
-              <ChevronDown className="size-3.5" aria-hidden="true" />
+              <ChevronDown className="icon-optical size-3.5" aria-hidden="true" />
               Later {unitLabel}
               <span className="ml-auto tabular-nums text-subtle">{later > 0 ? later : ""}</span>
             </button>
@@ -493,7 +496,7 @@ export function JumpNav({
             <span className="ml-auto inline-flex items-center gap-2 text-subtle">
               <span className="text-[0.75rem] tabular-nums">{selected.items.length}</span>
               <ChevronDown
-                className="size-4 shrink-0 transition-transform duration-150 group-open:rotate-180"
+                className="jump-chevron icon-optical size-4 shrink-0 transition-transform duration-150 ease-[cubic-bezier(0.22,1,0.36,1)] group-open:rotate-180"
                 aria-hidden="true"
               />
             </span>
@@ -515,7 +518,7 @@ export function JumpNav({
             <span className="mt-0.5 block text-[0.78rem] text-muted">{menuHint}</span>
           </span>
           <ChevronDown
-            className="size-4 shrink-0 text-subtle transition-transform duration-150 group-open:rotate-180"
+            className="jump-chevron icon-optical size-4 shrink-0 text-subtle transition-transform duration-150 ease-[cubic-bezier(0.22,1,0.36,1)] group-open:rotate-180"
             aria-hidden="true"
           />
         </summary>

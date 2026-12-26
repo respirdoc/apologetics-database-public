@@ -36,7 +36,7 @@ export function EntryCard({
           />
         </div>
       ) : null}
-      <div className={cn("flex flex-1 flex-col gap-3 p-5", featured && "sm:p-7")}>
+      <div className={cn("flex flex-1 flex-col gap-2 p-5", featured && "sm:p-7")}>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
           <span className="text-[0.72rem] font-semibold uppercase tracking-[0.1em] text-accent">
             {doc.meta.navLabel}

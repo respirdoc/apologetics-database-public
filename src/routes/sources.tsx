@@ -7,7 +7,7 @@ function Sources() {
   const html = getSourcesHtml();
   return (
     <main className="mx-auto w-full max-w-[46rem] px-4 py-12 sm:px-6 sm:py-16">
-      <h1 className="font-display text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">
+      <h1 className="font-display text-4xl font-semibold tracking-[-0.04em] text-ink text-balance sm:text-5xl">
         Sources
       </h1>
       <p className="mt-4 text-lg leading-relaxed text-muted">

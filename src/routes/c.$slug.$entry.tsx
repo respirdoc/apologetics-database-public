@@ -3,6 +3,7 @@ import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-route
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { getEntry } from "@/lib/content";
 import { legacyEntryRedirect } from "@/lib/redirects";
+import { CopyLink } from "@/components/copy-link";
 import { PageToc } from "@/components/page-toc";
 import { StrengthBadge } from "@/components/strength-badge";
 
@@ -80,11 +81,12 @@ function EntryPage() {
                 </>
               ) : null}
             </p>
-            <h1 className="mt-3 font-display text-[2.15rem] font-semibold leading-[1.12] tracking-[-0.04em] text-ink sm:text-[2.75rem]">
+            <h1 className="mt-2.5 font-display text-[2.15rem] font-semibold leading-[1.12] tracking-[-0.04em] text-ink text-balance sm:text-[2.75rem]">
               {entry.displayTitle}
             </h1>
-            <div className="mt-4">
+            <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
               <StrengthBadge strength={entry.strength} />
+              <CopyLink />
             </div>
             <PageToc
               html={entry.html}
@@ -122,12 +124,12 @@ function EntryPage() {
                 <Link
                   to="/c/$slug/$entry"
                   params={{ slug: doc.meta.slug, entry: prev.slug }}
-                  className="rounded-xl bg-surface px-4 py-4 text-fg no-underline shadow-[var(--shadow-border)]"
+                  className="card-lift rounded-xl bg-surface px-4 py-4 text-fg no-underline"
                 >
                   <span className="inline-flex items-center gap-1 text-[0.72rem] font-semibold uppercase tracking-[0.08em] text-subtle">
-                    <ArrowLeft className="size-3.5" /> Previous
+                    <ArrowLeft className="icon-optical size-3.5" /> Previous
                   </span>
-                  <span className="mt-1 block font-medium text-ink">{prev.displayTitle}</span>
+                  <span className="mt-1 block font-medium text-ink text-balance">{prev.displayTitle}</span>
                 </Link>
               ) : (
                 <span />
@@ -136,12 +138,12 @@ function EntryPage() {
                 <Link
                   to="/c/$slug/$entry"
                   params={{ slug: doc.meta.slug, entry: next.slug }}
-                  className="rounded-xl bg-surface px-4 py-4 text-right text-fg no-underline shadow-[var(--shadow-border)]"
+                  className="card-lift rounded-xl bg-surface px-4 py-4 text-right text-fg no-underline"
                 >
                   <span className="inline-flex items-center justify-end gap-1 text-[0.72rem] font-semibold uppercase tracking-[0.08em] text-subtle">
-                    Next <ArrowRight className="size-3.5" />
+                    Next <ArrowRight className="icon-optical size-3.5" />
                   </span>
-                  <span className="mt-1 block font-medium text-ink">{next.displayTitle}</span>
+                  <span className="mt-1 block font-medium text-ink text-balance">{next.displayTitle}</span>
                 </Link>
               ) : null}
             </nav>
@@ -160,7 +162,7 @@ function EntryPage() {
 
         {related.length > 0 ? (
           <section className="mt-16 border-t border-border pt-10">
-            <h2 className="font-display text-2xl font-semibold tracking-[-0.03em] text-ink">
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.03em] text-ink text-balance">
               More in {doc.meta.navLabel}
             </h2>
             <div className="mt-5 grid gap-3 md:grid-cols-3">
@@ -169,11 +171,11 @@ function EntryPage() {
                   key={item.slug}
                   to="/c/$slug/$entry"
                   params={{ slug: doc.meta.slug, entry: item.slug }}
-                  className="rounded-xl bg-surface px-4 py-4 text-fg no-underline shadow-[var(--shadow-border)]"
+                  className="card-lift rounded-xl bg-surface px-4 py-4 text-fg no-underline"
                 >
-                  <span className="block font-medium text-ink">{item.displayTitle}</span>
+                  <span className="block font-medium text-ink text-balance">{item.displayTitle}</span>
                   {item.summary ? (
-                    <span className="mt-2 block line-clamp-2 text-sm text-muted">
+                    <span className="mt-1.5 block line-clamp-2 text-sm text-muted">
                       {item.summary}
                     </span>
                   ) : null}
