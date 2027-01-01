@@ -22,7 +22,9 @@ export const Route = createRootRoute({
       { name: "theme-color", content: "#F4F0E6" },
     ],
     links: [
-      { rel: "icon", type: "image/svg+xml", href: assetUrl("/favicon.svg") },
+      { rel: "icon", href: assetUrl("/favicon.ico"), sizes: "any" },
+      { rel: "apple-touch-icon", sizes: "180x180", href: assetUrl("/apple-touch-icon.png") },
+      { rel: "manifest", href: assetUrl("/site.webmanifest") },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
@@ -30,8 +32,6 @@ export const Route = createRootRoute({
         href: "https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,650&display=swap",
       },
       { rel: "stylesheet", href: appCss },
-      { rel: "manifest", href: assetUrl("/__grok/manifest.webmanifest") },
-      { rel: "apple-touch-icon", href: assetUrl("/__grok/icon-180.png") },
     ],
   }),
   notFoundComponent: NotFound,
