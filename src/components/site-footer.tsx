@@ -68,7 +68,10 @@ export function SiteFooter() {
           ))}
         </div>
       </div>
-      <p className="mx-auto w-full max-w-[80rem] border-t border-border px-4 py-5 text-[0.8rem] text-subtle sm:px-6">
+      <p
+        className="mx-auto w-full max-w-[80rem] border-t border-border px-4 py-5 text-[0.8rem] text-subtle sm:px-6"
+        suppressHydrationWarning
+      >
         © {new Date().getFullYear()} Apologetics Database. Ratings measure evidential force, not devotion.
       </p>
     </footer>
